@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d3bff">
+  <meta name="description" content="Explore food additives, scientific evidence, and regulatory information with FoodLabel AI.">
+  <title>FoodLabel AI — Understand what's inside</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FoodLabel AI home">
+      <span class="brand-mark" aria-hidden="true">FL</span>
+      <span>FoodLabel <b>AI</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span class="menu-lines" aria-hidden="true">☰</span>
+      <span class="menu-label">Menu</span>
+    </button>
+
+    <nav class="desktop-nav" id="primaryNav" aria-label="Main navigation">
+      <a href="#scanner">Scan a label</a>
+      <a href="#ask">Ask a question</a>
+      <a href="#ingredients">Ingredients</a>
+    </nav>
+    <a class="header-link" href="#ask">Explore the evidence <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="eyebrow-line"></span> FOOD LABELS, MADE CLEARER</div>
+        <h1>What’s really<br>in your <span>food?</span></h1>
+        <p class="hero-description">Look up an ingredient, explore what the research says, and understand how regulations differ in India, the EU and the US.</p>
+
+        <div class="hero-label">
+          <div class="label-heading">
+            <span class="label-symbol" aria-hidden="true">✳</span>
+            <div>
+              <p class="label-title">Ingredients, explained.</p>
+              <p class="label-subtitle">Choose a highlighted additive to start exploring.</p>
+            </div>
+          </div>
+          <div class="label-chips" aria-label="Example ingredients">
+            <button class="chip" data-question="What is tartrazine (INS 102), and why is it used in food?">Tartrazine <span>INS 102</span></button>
+            <button class="chip" data-question="What is sodium benzoate (INS 211), and what does the scientific evidence say about it?">Sodium benzoate <span>INS 211</span></button>
+            <button class="chip" data-question="What is citric acid (INS 330), and why is it used in food?">Citric acid <span>INS 330</span></button>
+          </div>
+          <p class="label-hint">These examples are prompts, not safety ratings.</p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button-sun" href="#scanner">Scan a food label <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#ask">Ask about an ingredient <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="hero-meta">
+          <span><b aria-hidden="true">✓</b> Evidence-led explanations</span>
+          <span><b aria-hidden="true">✓</b> Source-aware results</span>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="decoration-ring ring-one"></div>
+        <div class="decoration-ring ring-two"></div>
+        <div class="floating-star star-one">✳</div>
+        <div class="floating-star star-two">✦</div>
+        <div class="mini-label-card">
+          <div class="mini-label-top"><span>FOOD LABEL</span><span>•••</span></div>
+          <h2>Ingredients</h2>
+          <div class="fake-line line-full"></div><div class="fake-line line-long"></div><div class="fake-line line-short"></div>
+          <div class="mini-rule"></div>
+          <div class="mini-ingredient"><i class="dot dot-yellow"></i><span>Tartrazine</span><b>INS 102</b></div>
+          <div class="mini-ingredient"><i class="dot dot-coral"></i><span>Sodium benzoate</span><b>INS 211</b></div>
+          <div class="mini-ingredient"><i class="dot dot-green"></i><span>Citric acid</span><b>INS 330</b></div>
+          <div class="scan-beam"></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">↗</span><span><b>Sources matter</b><small>Documents & page numbers</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-status"></span><span><b>Check the context</b><small>Rules depend on conditions</small></span></div>
+      </div>
+    </section>
+
+    <section class="feature-strip" aria-label="What FoodLabel AI helps with">
+      <article class="feature-item"><span class="feature-icon">⌕</span><span><b>Ingredient insights</b><small>Names, codes and functions</small></span></article>
+      <article class="feature-item"><span class="feature-icon">⌘</span><span><b>Scientific evidence</b><small>Research in context</small></span></article>
+      <article class="feature-item"><span class="feature-icon">◎</span><span><b>Regulatory context</b><small>India · EU · US</small></span></article>
+    </section>
+
+    <section class="section" id="scanner">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">01 / LABEL SCANNER</p>
+          <h2>Start with your <span>label.</span></h2>
+        </div>
+        <p class="section-intro">Upload a clear photo of the ingredient list. The website interface is ready; real OCR scanning will work after the Python backend is connected.</p>
+      </div>
+
+      <div class="scanner-layout">
+        <section class="panel upload-panel" aria-labelledby="uploadTitle">
+          <div class="panel-title-row">
+            <span class="step-badge">01</span>
+            <div><h3 id="uploadTitle">Choose a photo</h3><p class="panel-sub">JPG, PNG or WEBP · Up to 10 MB</p></div>
+          </div>
+          <label class="drop-zone" id="dropZone" for="labelInput">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <strong>Drop your label photo here</strong>
+            <span>or <u>browse your files</u></span>
+            <small>Use a sharp, well-lit photo with readable text.</small>
+          </label>
+          <input type="file" id="labelInput" accept="image/png,image/jpeg,image/webp" hidden>
+          <div class="file-preview hidden" id="filePreview">
+            <img id="previewImage" alt="Selected food label preview">
+            <div class="file-info"><b id="fileName">label.jpg</b><small id="fileSize">Image selected</small></div>
+            <button class="icon-button" id="removeFile" type="button" aria-label="Remove selected image">×</button>
+          </div>
+          <button class="button button-dark full-button" id="scanButton" type="button" disabled>Scan label <span aria-hidden="true">→</span></button>
+          <p class="inline-notice" id="scanNotice" role="status">Connect the Python API to enable real OCR and ingredient analysis.</p>
+        </section>
+
+        <aside class="panel tips-panel">
+          <p class="panel-eyebrow">A BETTER SCAN</p>
+          <h3>Help us read the fine print.</h3>
+          <ul class="tips-list">
+            <li>Keep the entire ingredient list in frame.</li>
+            <li>Avoid glare, shadows and motion blur.</li>
+            <li>Make sure small text is readable.</li>
+          </ul>
+          <div class="prototype-note"><b>Prototype notice</b><p>At present, the image is previewed in your browser only. It is not uploaded or analysed until the backend is connected.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section ask-section" id="ask">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">02 / INGREDIENT EXPLORER</p>
+          <h2>Curious about an <span>additive?</span></h2>
+        </div>
+        <p class="section-intro">Ask about any ingredient covered by the database. Start with a suggestion or type your own question.</p>
+      </div>
+
+      <div class="ask-layout">
+        <section class="panel question-panel" aria-labelledby="questionTitle">
+          <label class="input-label" id="questionTitle" for="questionInput">YOUR QUESTION</label>
+          <textarea id="questionInput" rows="4" maxlength="500" placeholder="e.g. What does scientific research say about sodium benzoate?"></textarea>
+          <div class="question-bottom">
+            <span id="charCount">0 / 500</span>
+            <button class="button button-dark" id="askButton" type="button">Ask FoodLabel AI <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="inline-notice" id="askNotice" role="status">Question answering will be enabled when the Python RAG API is connected.</p>
+        </section>
+
+        <aside class="suggestions">
+          <p class="panel-eyebrow">NEED AN IDEA?</p>
+          <h3>Try one of these questions.</h3>
+          <div class="suggestion-list">
+            <button class="suggestion" data-question="What is tartrazine (INS 102), and why is it used in food?"><span class="suggestion-icon">✳</span><span><b>Ingredient basics</b><small>What is it and why is it used?</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-question="What does the scientific evidence say about the safety of sodium benzoate?"><span class="suggestion-icon">⌘</span><span><b>Scientific evidence</b><small>What do studies actually show?</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-question="What is the acceptable daily intake (ADI) of potassium sorbate, if established?"><span class="suggestion-icon">◉</span><span><b>ADI and exposure</b><small>Understand acceptable daily intake</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-question="How is silicon dioxide (INS 551) regulated in India, the EU and the US?"><span class="suggestion-icon">◎</span><span><b>Regulatory context</b><small>Compare regions and conditions</small></span><span class="suggestion-arrow">↗</span></button>
+          </div>
+        </aside>
+      </div>
+
+      <section class="answer-panel hidden" id="answerPanel" aria-live="polite">
+        <div class="answer-header"><span class="answer-badge">FL</span><div><b>FoodLabel AI response</b><small id="answerStatus">Response from connected API</small></div></div>
+        <div id="answerText"></div>
+        <div id="answerSources" class="answer-sources"></div>
+      </section>
+    </section>
+
+    <section class="section ingredients-section" id="ingredients">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">03 / INGREDIENT DIRECTORY</p>
+          <h2>Explore the <span>ingredients.</span></h2>
+        </div>
+        <p class="section-intro">Seven additives are currently included in the prototype database. Select an ingredient to prepare a question about it.</p>
+      </div>
+
+      <div class="ingredient-grid">
+        <button class="ingredient-card" data-ingredient="Tartrazine" data-question="What is tartrazine (INS 102), and what does scientific research say about it?"><span class="ingredient-color color-yellow"></span><span class="ingredient-name"><b>Tartrazine</b><small>Colouring agent</small></span><span class="ingredient-code">INS 102 · E102</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Sodium benzoate" data-question="What is sodium benzoate (INS 211), and what does scientific research say about it?"><span class="ingredient-color color-coral"></span><span class="ingredient-name"><b>Sodium benzoate</b><small>Preservative</small></span><span class="ingredient-code">INS 211 · E211</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Potassium sorbate" data-question="What is potassium sorbate (INS 202), and what does scientific research say about it?"><span class="ingredient-color color-green"></span><span class="ingredient-name"><b>Potassium sorbate</b><small>Preservative</small></span><span class="ingredient-code">INS 202 · E202</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Citric acid" data-question="What is citric acid (INS 330), and why is it used in food?"><span class="ingredient-color color-blue"></span><span class="ingredient-name"><b>Citric acid</b><small>Acidity regulator</small></span><span class="ingredient-code">INS 330 · E330</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Disodium guanylate" data-question="What is disodium guanylate (INS 627), and why is it used in food?"><span class="ingredient-color color-purple"></span><span class="ingredient-name"><b>Disodium guanylate</b><small>Flavour enhancer</small></span><span class="ingredient-code">INS 627 · E627</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Disodium inosinate" data-question="What is disodium inosinate (INS 631), and why is it used in food?"><span class="ingredient-color color-pink"></span><span class="ingredient-name"><b>Disodium inosinate</b><small>Flavour enhancer</small></span><span class="ingredient-code">INS 631 · E631</span><span class="ingredient-arrow">↗</span></button>
+        <button class="ingredient-card" data-ingredient="Silicon dioxide" data-question="What is silicon dioxide (INS 551), and what does scientific research say about it?"><span class="ingredient-color color-gray"></span><span class="ingredient-name"><b>Silicon dioxide</b><small>Anticaking agent</small></span><span class="ingredient-code">INS 551 · E551</span><span class="ingredient-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="disclaimer">
+      <span class="disclaimer-icon" aria-hidden="true">ⓘ</span>
+      <div><h2>Evidence, not a medical diagnosis.</h2><p>FoodLabel AI is an educational prototype. OCR may misread labels, source coverage is limited, and regulatory status depends on the jurisdiction, food category and conditions of use. Unverified information must not be treated as confirmed legal approval or proof of safety or harm.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">FL</span><span>FoodLabel <b>AI</b></span></a>
+    <span>Understand your label. Ask better questions.</span>
+    <span>© <span id="year"></span> FoodLabel AI</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
