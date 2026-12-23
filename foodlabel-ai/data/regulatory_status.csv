@@ -1,0 +1,22 @@
+ingredient_id,jurisdiction,food_category,status,conditions,source_url,checked_date
+ING001,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING001,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING001,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING002,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING002,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING002,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING003,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING003,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING003,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING004,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING004,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING004,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING005,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING005,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING005,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING006,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING006,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING006,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19
+ING007,India,Unspecified,unverified,Check current FSSAI rules and food category,https://www.fssai.gov.in/standards/product-standards,2026-10-19
+ING007,European Union,Unspecified,unverified,Check current EU additive list and permitted uses,https://food.ec.europa.eu/food-safety/food-improvement-agents/additives/database_en,2026-10-19
+ING007,United States,Unspecified,unverified,Check FDA authorization and applicable conditions,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19

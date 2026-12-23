@@ -1,0 +1,8 @@
+source_id,jurisdiction,source_title,local_filename,source_url,access_date,notes
+SRC001,India,FSSAI Food Products Standards and Food Additives Regulations 2011,fssai_food_additives_regulations_2011.pdf,https://www.fssai.gov.in/standards/product-standards,2026-10-19,Verify subsequent amendments and current applicable provisions
+SRC002,European Union,Regulation EC No 1333/2008 on food additives,eu_food_additives_regulation.pdf,https://eur-lex.europa.eu/eli/reg/2008/1333/oj,2026-10-19,Check current consolidated text and relevant amendments
+SRC003,United States,FDA Substances Added to Food inventory,us_fda_substances_added_to_food.xlsx,https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=foodsubstances,2026-10-19,Inventory is partial and does not establish authorization for every use
+SRC004,Scientific,JECFA Tartrazine assessment,tartrazine_jecfa_assessment.pdf,https://apps.who.int/food-additives-contaminants-jecfa-database/Home,2026-10-19,Confirm the saved report and evaluation details
+SRC005,Scientific,JECFA Sodium benzoate assessment,sodium_benzoate_jecfa_assessment.pdf,https://apps.who.int/food-additives-contaminants-jecfa-database/Home,2026-10-19,Confirm the saved report and evaluation details
+SRC006,Scientific,JECFA Potassium sorbate assessment,potassium_sorbate_jecfa_assessment.pdf,https://apps.who.int/food-additives-contaminants-jecfa-database/Home,2026-10-19,Confirm the saved report and evaluation details
+
